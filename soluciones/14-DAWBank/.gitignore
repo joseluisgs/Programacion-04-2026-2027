@@ -1,0 +1,31 @@
+# Compilación
+bin/
+obj/
+out/
+
+# Configuración de IDEs
+.idea/
+.vs/
+.vscode/
+*.sln.iml
+*.DotSettings.user
+
+# Archivos temporales
+*.user
+*.suo
+*.userprefs
+*.log
+*.cache
+*.pdb
+*.tmp
+*.bak
+
+# Paquetes y artefactos de NuGet
+*.nupkg
+*.snupkg
+packages/
+artifacts/
+
+# Publicaciones y resultados de test
+publish/
+TestResults/
