@@ -46,6 +46,9 @@ TestResults/
 /doc/
 /ejemplos/
 
+# Evaluación (exámenes, rúbricas, informes: nunca se sube)
+/evaluacion/
+
 # Presentaciones
 *.pptx
 
