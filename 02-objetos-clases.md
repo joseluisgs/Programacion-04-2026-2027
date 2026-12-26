@@ -201,8 +201,9 @@ No todas las clases las escribes tú: la propia biblioteca de clases de .NET (BC
 var azar = new Random();                    // objeto de una clase predefinida
 Console.WriteLine(azar.Next(1, 7));         // un dado: 1..6
 
-var datos = new List<int> { 10, 20, 30 };   // colección predefinida
-Console.WriteLine(datos.Count);             // 3
+var textoLargo = new StringBuilder("Hola"); // clase de System.Text (using System.Text)
+textoLargo.Append(" Mundo");
+Console.WriteLine(textoLargo.ToString());    // Hola Mundo
 
 var texto = "  Hola Mundo  ";               // string también es una clase
 Console.WriteLine(texto.Trim().ToUpper());  // HOLA MUNDO
@@ -211,11 +212,11 @@ var hoy = DateTime.Now;                     // objeto con fecha y hora
 Console.WriteLine($"Hoy es {hoy:dd/MM/yyyy} y son las {hoy:HH:mm}");
 ```
 
-El patrón es siempre el mismo: **`new` → punto → método o propiedad**. Da igual que la clase la hayas escrito tú (`Gato`) o que venga de fábrica (`Random`, `List<T>`, `DateTime`): `new Random()` crea una instancia, `azar.Next(1, 7)` llama a un método de esa instancia y `hoy.Year` lee una propiedad.
+El patrón es siempre el mismo: **`new` → punto → método o propiedad**. Da igual que la clase la hayas escrito tú (`Gato`) o que venga de fábrica (`Random`, `StringBuilder`, `DateTime`): `new Random()` crea una instancia, `azar.Next(1, 7)` llama a un método de esa instancia y `hoy.Year` lee una propiedad.
 
 📌 **Ejemplo real:** Un videojuego usa `new Random()` para decidir qué objeto cae del cielo; una app de mensajería usa `new StringBuilder()` (clase de `System.Text`) para concatenar miles de mensajes sin gastar memoria; cualquier programa con fechas trabaja con objetos `DateTime` en vez de cadenas sueltas.
 
-> 💡 **Consejo:** Cuando en un ejercicio necesites algo "de fábrica" (fechas, azar, texto largo, colecciones), no lo reinventes: busca si la BCL ya tiene una clase para eso. Eso es reutilizar librerías de objetos, y es como se programa de verdad.
+> 💡 **Consejo:** Cuando en un ejercicio necesites algo "de fábrica" (fechas, azar, texto largo), no lo reinventes: busca si la BCL ya tiene una clase para eso. Eso es reutilizar librerías de objetos, y es como se programa de verdad.
 
 > 📝 **Nota:** `string`, `int` y `DateTime` son tipos, pero por debajo son clases con métodos: por eso `"hola".ToUpper()` funciona aunque `string` no lo hayas definido. En C# casi todo es objeto; la diferencia está en cómo se copian (punto 5).
 
@@ -271,6 +272,6 @@ En el siguiente punto veremos cómo se organiza un proyecto en C#: espacios de n
 
 - [ ] Definir la clase (el molde) antes que las instancias que fabricarás con ella
 - [ ] Recordar que `new` devuelve una referencia: dos objetos iguales no son el mismo objeto
-- [ ] No reinventar lo que la biblioteca de .NET ya trae (`Random`, `DateTime`, `List<T>`...)
+- [ ] No reinventar lo que la biblioteca de .NET ya trae (`Random`, `DateTime`, `StringBuilder`...)
 - [ ] Comprobar las referencias contra `null` antes de usarlas
 - [ ] Distinguir siempre: la variable vive en el stack, el objeto en el heap

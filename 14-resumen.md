@@ -102,7 +102,7 @@ graph TD
 - **`new`:** reserva memoria, inicializa y devuelve una **referencia**
 - **Stack vs. heap:** variables y referencias en el stack; objetos en el heap
 - **`null`:** referencia que no apunta a nada; acceso seguro con `?.`
-- **Clases predefinidas:** `Random`, `DateTime`, `List<T>`... se usan igual que las tuyas
+- **Clases predefinidas:** `Random`, `DateTime`, `StringBuilder`... se usan igual que las tuyas
 
 📌 **Ejemplo real:** Dos pedidos con el mismo contenido son dos objetos distintos con identidad propia; el sistema los rastrea por su referencia.
 

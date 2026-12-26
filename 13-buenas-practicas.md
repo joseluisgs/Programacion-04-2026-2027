@@ -154,11 +154,11 @@ Evita operaciones costosas (consultas a base de datos, cálculos complejos) dent
 
 ```csharp
 // ❌ MALO: cada consulta de la propiedad lanza una consulta a la BD
-public List<Usuario> Usuarios => Repositorio.ObtenerTodos();
+public Usuario[] Usuarios => Repositorio.ObtenerTodos();
 
 // ✅ BUENO: el coste se paga solo cuando se necesita
-private readonly Lazy<List<Usuario>> _usuarios = new(Repositorio.ObtenerTodos);
-public List<Usuario> Usuarios => _usuarios.Value;
+private readonly Lazy<Usuario[]> _usuarios = new(Repositorio.ObtenerTodos);
+public Usuario[] Usuarios => _usuarios.Value;
 ```
 
 > ⚠️ **Advertencia:** Una propiedad debe parecer barata: quien la llama no espera que "haga cosas raras". Si leer algo es caro, mejor es un método (`ObtenerUsuarios()`), que avisa por su nombre de que hay trabajo detrás.
