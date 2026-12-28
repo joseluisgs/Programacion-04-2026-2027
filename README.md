@@ -39,7 +39,7 @@ UD04. Programación Orientada a Objetos. 1DAW. Curso 2026-2027.
 
 ## Resultados de aprendizaje y criterios de evaluación
 
-- RA 2: Escribe y prueba programas sencillos, reconociendo y aplicando los fundamentos de la programación orientada a objetos.
+- RA2: Escribe y prueba programas sencillos, reconociendo y aplicando los fundamentos de la programación orientada a objetos.
 
   - CCEE:
 
@@ -54,7 +54,7 @@ UD04. Programación Orientada a Objetos. 1DAW. Curso 2026-2027.
     - i) Se ha utilizado el entorno integrado de desarrollo en la creación y compilación de programas simples.
 
 
-- RA 4: Desarrolla programas organizados en clases analizando y aplicando los principios de la programación orientada a objetos..
+- RA4: Desarrolla programas organizados en clases analizando y aplicando los principios de la programación orientada a objetos..
 
   - CCEE:
 
