@@ -149,7 +149,7 @@ graph TD
 
 ### 3.3.1. Solución (.slnx)
 
-Una **solución** es un contenedor que agrupa uno o más **proyectos** relacionados, como diferentes piezas de una aplicación grande (por ejemplo, la web, la app móvil y la librería de utilidades). Define la estructura general y las dependencias entre proyectos. En .NET 10 el formato por defecto es el fichero **`.slnx`** (XML); si encuentras un `.sln` antiguo, puedes migrarlo con `dotnet sln migrate`.
+Una **solución** es un contenedor que agrupa uno o más **proyectos** relacionados, como diferentes piezas de una aplicación grande (por ejemplo, la web, la app móvil y la librería de utilidades). Define la estructura general y las dependencias entre proyectos. En .NET 11 el formato por defecto es el fichero **`.slnx`** (XML); si encuentras un `.sln` antiguo, puedes migrarlo con `dotnet sln migrate`.
 
 ### 3.3.2. Proyecto (.csproj)
 
@@ -298,7 +298,7 @@ Fíjate en que el patrón es **idéntico** al de cualquier clase: `new Table()` 
 | Error | Por qué ocurre | Cómo evitarlo |
 | :--- | :--- | :--- |
 | **`NU1101: no se encuentra el paquete`** | Error en el nombre o falta el *restore* | Revisa el nombre y ejecuta `dotnet restore` |
-| **Versión incompatible con el framework** | El paquete no soporta `net10.0` | Comprueba la versión con `dotnet list package` |
+| **Versión incompatible con el framework** | El paquete no soporta `net11.0` | Comprueba la versión con `dotnet list package` |
 | **Olvidar el `using`** | El paquete está instalado pero no se importa | Añade `using Spectre.Console;` (o el que corresponda) |
 | **Comando en la carpeta equivocada** | Se lanzó fuera de la carpeta del `.csproj` | Entra en la carpeta del proyecto antes de `dotnet add package` |
 
@@ -321,7 +321,7 @@ Este es el mapa completo que verás en el explorador de Rider al crear un proyec
 | **File-scoped namespace** | Forma moderna (C# 10+): `namespace X;` sin llaves |
 | **`using`** | Importa un namespace al archivo para usar sus tipos a corto |
 | **`using static`** | Importa los miembros estáticos de una clase (`Sqrt(...)` en vez de `Math.Sqrt`) |
-| **Solución (.slnx)** | Contenedor de proyectos relacionados; formato XML por defecto en .NET 10 |
+| **Solución (.slnx)** | Contenedor de proyectos relacionados; formato XML por defecto en .NET 11 |
 | **Proyecto (.csproj)** | Unidad que se compila a un ensamblado con sus dependencias |
 | **Ensamblado** | Resultado de compilar: `.exe` ejecutable o `.dll` biblioteca |
 | **`dotnet new / build / run`** | Crear, compilar y ejecutar un proyecto desde la CLI |
