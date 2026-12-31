@@ -4,8 +4,8 @@ public class Gato {
     // Estado, debemos poner el modificador de acceso
     // Lo recomendable es que sea privado todo lo que no se quiera
     // que sea accesible desde fuera de la clase
-    public string Nombre;
-    private int _edad;
+    public string Nombre = string.Empty;
+    private int _edad = 0;
     
     // Comportamiento
     // Lo ideal es que crear la interfaz pública de la clase

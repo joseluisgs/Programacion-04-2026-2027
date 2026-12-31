@@ -3,8 +3,8 @@
 public class Gato {
     public int Edad;
     public bool EsDomestico;
-    public string Nombre;
-    public string Raza;
+    public string Nombre = string.Empty;
+    public string Raza = string.Empty;
 
     
     public override string ToString() {
@@ -15,7 +15,7 @@ public class Gato {
         return HashCode.Combine(Nombre, Edad, Raza, EsDomestico);
     }
 
-    public override bool Equals(object obj) {
+    public override bool Equals(object? obj) {
         if (obj is Gato gato)
             return gato.Nombre == Nombre && gato.Edad == Edad && gato.Raza == Raza && gato.EsDomestico == EsDomestico;
         return false;

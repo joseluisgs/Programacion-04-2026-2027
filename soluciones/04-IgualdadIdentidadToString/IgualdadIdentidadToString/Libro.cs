@@ -1,7 +1,7 @@
 ﻿namespace IgualdadIdentidadToString;
 
 public class Libro {
-    public string Titulo;
+    public string Titulo = string.Empty;
 
     // Poder imprimirlo, hay que hacer el ToString
     public override string ToString() {

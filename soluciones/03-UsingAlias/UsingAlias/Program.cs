@@ -15,3 +15,5 @@ var s1 = new MyStruct();
 var c1 = new A.MyClaseA();
 var c2 = new B.MyClaseA();
 var o = new B.Otro();
+
+Console.WriteLine($"MyStruct: {s1.Edad}");
